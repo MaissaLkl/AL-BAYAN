@@ -4,6 +4,15 @@ A web application that helps learners, especially in underserved regions of Alge
 
 Natural Language Processing course project, ENSIA, Fall 2025.
 
+## Repository Links
+
+### GitHub Repositories
+- **Website (Frontend + Backend)**: [Zinebbrk/el-bayan](https://github.com/Zinebbrk/el-bayan)
+- **RAG System**: [HamzaAbdelazizDia/Al-BAYAN](https://github.com/HamzaAbdelazizDia/Al-BAYAN)
+
+### Datasets
+- **Preprocessed Datasets**: [Google Drive folder](https://drive.google.com/drive/folders/1Yi59y99ok6fBii7EnWhYvKRtWBHpJ0rt?usp=drive_link)
+
 ## Features
 
 - Lessons at three levels (beginner, intermediate, advanced) with progressive unlocking
